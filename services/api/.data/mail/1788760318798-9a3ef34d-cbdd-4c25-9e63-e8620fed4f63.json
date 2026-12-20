@@ -1,0 +1,6 @@
+{
+  "to": "site@demo.pranava",
+  "subject": "Reset your Pranava HomeFlow password",
+  "text": "Reset your password: http://localhost:5173/reset/qa3_zY8DZqNEbBg6p6HjaU26EirBY7WvNyHa3c3zNx8\n\nThis link expires in 1 hour.",
+  "sent_at": "2026-09-07T05:51:58.798Z"
+}
